@@ -1,0 +1,25 @@
+---
+apiVersion: fujictl.dev/v1alpha1
+kind: Recipe
+metadata:
+  name: "kodak-ektar"
+spec:
+  displayName: "Kodak Ektar"
+  filmSimulation: classic-chrome
+  dynamicRange: auto
+  dynamicRangePriority: "off"
+  whiteBalance:
+    mode: colour-temperature
+    red: 3
+    blue: 0
+    kelvin: 6050
+  grain:
+    strength: "off"
+  colourChromeEffect: strong
+  colourChromeFxBlue: weak
+  highlight: 1
+  shadow: -2
+  colour: 4
+  sharpness: 0
+  noiseReduction: -4
+  clarity: 3

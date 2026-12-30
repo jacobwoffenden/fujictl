@@ -1,11 +1,3 @@
 .build/
 .swiftpm/
 .DS_Store
-
-# Local camera snapshots
-/backups/
-/recipes.yaml
-
-# Local experiments and draft examples
-/contrib/
-/examples/

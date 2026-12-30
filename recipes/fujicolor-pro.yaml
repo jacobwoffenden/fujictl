@@ -1,0 +1,26 @@
+---
+apiVersion: fujictl.dev/v1alpha1
+kind: Recipe
+metadata:
+  name: "fujicolor-pro"
+spec:
+  displayName: "Fujicolor Pro"
+  filmSimulation: classic-negative
+  dynamicRange: DR400
+  dynamicRangePriority: "off"
+  whiteBalance:
+    mode: colour-temperature
+    red: 0
+    blue: -4
+    kelvin: 4900
+  grain:
+    strength: strong
+    size: small
+  colourChromeEffect: strong
+  colourChromeFxBlue: weak
+  highlight: -2
+  shadow: 4
+  colour: 4
+  sharpness: -2
+  noiseReduction: -4
+  clarity: -4
