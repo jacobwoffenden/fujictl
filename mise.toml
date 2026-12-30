@@ -1,0 +1,16 @@
+[tasks]
+build = "swift build"
+test = "swift test"
+fmt = "swift format --in-place --recursive Package.swift Sources Tests"
+lint = "swift format lint --strict --recursive Package.swift Sources Tests"
+release = "swift build -c release"
+
+[tasks.install]
+depends = ["release"]
+run = """
+mkdir -p "$HOME/.local/bin"
+install -m 755 "$(swift build -c release --show-bin-path)/fujictl" "$HOME/.local/bin/fujictl"
+"""
+
+[tasks.check]
+depends = ["lint", "test"]
