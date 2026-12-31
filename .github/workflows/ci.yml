@@ -1,0 +1,32 @@
+---
+name: ci
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  ci:
+    runs-on: macos-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        id: checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Lint
+        id: lint
+        run: swift format lint --strict --recursive Package.swift Sources Tests
+
+      - name: Build
+        id: build
+        run: swift build
+
+      - name: Test
+        run: swift test
