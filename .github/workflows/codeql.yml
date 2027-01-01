@@ -13,7 +13,7 @@ permissions: {}
 
 jobs:
   codeql:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.language == 'swift' && 'macos-latest' || 'ubuntu-latest' }}
     permissions:
       actions: read
       contents: read
