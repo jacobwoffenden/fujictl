@@ -1,0 +1,13 @@
+---
+apiVersion: fujictl.dev/v1alpha1
+kind: Camera
+metadata:
+  name: "x100v"
+spec:
+  model: X100V
+  slots:
+    C1: "kodak-portra"
+    C2: "fujicolor-pro"
+    C3: "kodak-ultramax"
+    C4: "kodak-ektar"
+    C5: "kentmere-pan"

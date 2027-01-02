@@ -1,0 +1,25 @@
+---
+apiVersion: fujictl.dev/v1alpha1
+kind: Recipe
+metadata:
+  name: "kodak-portra"
+spec:
+  displayName: "Kodak Portra"
+  filmSimulation: classic-chrome
+  dynamicRange: DR400
+  dynamicRangePriority: "off"
+  whiteBalance:
+    mode: auto
+    red: 1
+    blue: -5
+  grain:
+    strength: strong
+    size: small
+  colourChromeEffect: strong
+  colourChromeFxBlue: weak
+  highlight: -1
+  shadow: -1
+  colour: 2
+  sharpness: -2
+  noiseReduction: -4
+  clarity: 0

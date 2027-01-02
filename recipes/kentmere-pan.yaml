@@ -1,0 +1,26 @@
+---
+apiVersion: fujictl.dev/v1alpha1
+kind: Recipe
+metadata:
+  name: "kentmere-pan"
+spec:
+  displayName: "Kentmere Pan"
+  filmSimulation: acros-g
+  dynamicRange: auto
+  dynamicRangePriority: "off"
+  whiteBalance:
+    mode: auto
+    red: 7
+    blue: 6
+  grain:
+    strength: strong
+    size: large
+  colourChromeEffect: "off"
+  colourChromeFxBlue: "off"
+  monochromeWC: 0
+  monochromeMG: 0
+  highlight: 1
+  shadow: 1
+  sharpness: 3
+  noiseReduction: -4
+  clarity: 1
