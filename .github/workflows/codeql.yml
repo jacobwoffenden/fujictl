@@ -36,11 +36,12 @@ jobs:
         uses: github/codeql-action/init@v4.39.7
         with:
           languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.language == 'swift' && 'manual' || 'none' }}
           queries: security-extended
 
-      - name: CodeQL Autobuild
-        id: codeql_autobuild
-        uses: github/codeql-action/autobuild@v4.39.7
+      - name: Build Swift
+        if: matrix.language == 'swift'
+        run: swift build
 
       - name: CodeQL Analysis
         id: codeql_analysis
